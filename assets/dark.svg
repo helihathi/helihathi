@@ -95,7 +95,7 @@
       <text x="0" y="335">        | /      \ | /      \ |     </text>
       <text x="0" y="360">        O -------- O -------- O     </text>
       <text x="0" y="410" fill="#38BDF8">  &gt;&gt;&gt; SYSTEM: ONLINE</text>
-      <text x="0" y="440" fill="#94A3B8">  &gt;&gt;&gt; FOCUS:  COMPUTER VISION</text>
+      <text x="0" y="440" fill="#94A3B8">  &gt;&gt;&gt; FOCUS:  DATA SCIENCE &amp; AI</text>
       <text x="0" y="470" fill="#10B981">  &gt;&gt;&gt; MODEL:  PREDICTIVE AI</text>
       
       <!-- Blinking Terminal Cursor -->
@@ -141,8 +141,8 @@
     <g transform="translate(40, 245)" class="text-sub">
       <text x="0" y="0">📍  <tspan fill="#F8FAFC">Location:</tspan> Ahmedabad, India / Remote Available</text>
       <text x="0" y="32">🎓  <tspan fill="#F8FAFC">Education:</tspan> M.Tech in Data Science</text>
-      <text x="0" y="64">💡  <tspan fill="#F8FAFC">Current Focus:</tspan> Portfolio Optimization using Machine Learning</text>
-      <text x="0" y="96">🚀  <tspan fill="#F8FAFC">Status:</tspan> Actively seeking AI/ML &amp; Data Science Internships</text>
+      <text x="0" y="64">💡  <tspan fill="#F8FAFC">Current Focus:</tspan> Data Science, Machine Learning and AI Agents</text>
+      <text x="0" y="96">🚀  <tspan fill="#F8FAFC">Status:</tspan> Open to internships and full-time roles in Data Science and AI/ML</text>
     </g>
 
     <!-- Glowing Tech Stack Pills (With Hover Scale & Pulsing Glow) -->
