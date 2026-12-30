@@ -16,9 +16,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=58a6ff&center=true&vCenter=true&width=660&height=48&lines=AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;M.Tech+Data+Science+Scholar+%F0%9F%8E%93;Vision+Systems+%26+Time-Series+Forecasting+%F0%9F%91%81%EF%B8%8F;Actively+Seeking+AI%2FML+Opportunities+%F0%9F%92%BC;Translating+Research+into+Reality+%E2%9C%A8">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=1d4ed8&center=true&vCenter=true&width=660&height=48&lines=AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;M.Tech+Data+Science+Scholar+%F0%9F%8E%93;Vision+Systems+%26+Time-Series+Forecasting+%F0%9F%91%81%EF%B8%8F;Actively+Seeking+AI%2FML+Opportunities+%F0%9F%92%BC;Translating+Research+into+Reality+%E2%9C%A8">
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=1d4ed8&center=true&vCenter=true&width=660&height=48&lines=AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;M.Tech+Data+Science+Scholar+%F0%9F%8E%93;Vision+Systems+%26+Time-Series+Forecasting+%F0%9F%91%81%EF%B8%8F;Actively+Seeking+AI%2FML+Opportunities+%F0%9F%92%BC;Translating+Research+into+Reality+%E2%9C%A8">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=58a6ff&center=true&vCenter=true&width=660&height=48&lines=AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;M.Tech+Data+Science+Scholar+%F0%9F%8E%93;Vision+Systems+%26+Time-Series+Forecasting+%F0%9F%91%81%EF%B8%8F;Exploring+LLMs%2C+RAG+%26+AI+Agents+%F0%9F%A7%A0;Open+to+Internships+%26+Full-Time+Roles+%F0%9F%92%BC;Translating+Research+into+Reality+%E2%9C%A8">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=1d4ed8&center=true&vCenter=true&width=660&height=48&lines=AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;M.Tech+Data+Science+Scholar+%F0%9F%8E%93;Vision+Systems+%26+Time-Series+Forecasting+%F0%9F%91%81%EF%B8%8F;Exploring+LLMs%2C+RAG+%26+AI+Agents+%F0%9F%A7%A0;Open+to+Internships+%26+Full-Time+Roles+%F0%9F%92%BC;Translating+Research+into+Reality+%E2%9C%A8">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=1d4ed8&center=true&vCenter=true&width=660&height=48&lines=AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;M.Tech+Data+Science+Scholar+%F0%9F%8E%93;Vision+Systems+%26+Time-Series+Forecasting+%F0%9F%91%81%EF%B8%8F;Exploring+LLMs%2C+RAG+%26+AI+Agents+%F0%9F%A7%A0;Open+to+Internships+%26+Full-Time+Roles+%F0%9F%92%BC;Translating+Research+into+Reality+%E2%9C%A8">
   </picture>
 </p>
 
@@ -32,7 +32,7 @@
 ⚡ `Machine Learning Models` &nbsp;**❯**&nbsp; Regression, classification, and time-series forecasting  
 ⚡ `Computer Vision` &nbsp;**❯**&nbsp; Object detection, segmentation, and medical imaging  
 ⚡ `Predictive Analytics` &nbsp;**❯**&nbsp; Feature engineering and model interpretability  
-⚡ `Portfolio Optimization` &nbsp;**❯**&nbsp; ML-driven financial modelling  
+⚡ `Large Language Models` &nbsp;**❯**&nbsp; Learning RAG and agent workflows  
 
 <br/>
 
@@ -108,9 +108,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Remote%20SW%20Dev-Internship-22c55e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Remote SW Dev Internship">
-  <img src="https://img.shields.io/badge/AI%20%26%20ML-Internship-f59e0b?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI ML Internship">
-  <img src="https://img.shields.io/badge/Data%20Science-Internship-ec4899?style=for-the-badge&logo=kaggle&logoColor=white" alt="Data Science Internship">
+  <img src="https://img.shields.io/badge/Remote%20SW%20Dev-Internship%20%26%20Full--Time-22c55e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Remote SW Dev, internship and full-time">
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-Internship%20%26%20Full--Time-f59e0b?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI and ML, internship and full-time">
+  <img src="https://img.shields.io/badge/Data%20Science-Internship%20%26%20Full--Time-ec4899?style=for-the-badge&logo=kaggle&logoColor=white" alt="Data Science, internship and full-time">
 </p>
 
 <br/>
