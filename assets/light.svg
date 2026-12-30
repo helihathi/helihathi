@@ -85,7 +85,7 @@
       <text x="0" y="335">        | /      \ | /      \ |     </text>
       <text x="0" y="360">        O -------- O -------- O     </text>
       <text x="0" y="410" fill="#0284C7">  &gt;&gt;&gt; SYSTEM: ONLINE</text>
-      <text x="0" y="440" fill="#475569">  &gt;&gt;&gt; FOCUS:  COMPUTER VISION</text>
+      <text x="0" y="440" fill="#475569">  &gt;&gt;&gt; FOCUS:  DATA SCIENCE &amp; AI</text>
       <text x="0" y="470" fill="#10B981">  &gt;&gt;&gt; MODEL:  PREDICTIVE AI</text>
       
       <rect x="220" y="398" width="10" height="15" fill="#0284C7">
@@ -127,8 +127,8 @@
     <g transform="translate(40, 245)" class="text-sub">
       <text x="0" y="0">📍  <tspan fill="#0F172A">Location:</tspan> Ahmedabad, India / Remote Available</text>
       <text x="0" y="32">🎓  <tspan fill="#0F172A">Education:</tspan> M.Tech in Data Science</text>
-      <text x="0" y="64">💡  <tspan fill="#0F172A">Current Focus:</tspan> Portfolio Optimization using Machine Learning</text>
-      <text x="0" y="96">🚀  <tspan fill="#0F172A">Status:</tspan> Actively seeking AI/ML &amp; Data Science Internships</text>
+      <text x="0" y="64">💡  <tspan fill="#0F172A">Current Focus:</tspan> Data Science, Machine Learning and AI Agents</text>
+      <text x="0" y="96">🚀  <tspan fill="#0F172A">Status:</tspan> Open to internships and full-time roles in Data Science and AI/ML</text>
     </g>
 
     <!-- Glowing Tech Stack Pills -->
